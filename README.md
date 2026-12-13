@@ -1,5 +1,7 @@
 # 对话记忆与语义检索
 
+[Engineering Lab](https://github.com/Maimai10808/engineering-lab) · AI-06 · `ai-06-agent-memory`
+
 [学习指南](docs/LEARNING_GUIDE.md) · [核心知识总结](docs/AIAgentMemory核心知识总结.md) · [记忆管理器](src/memory/memory.manager.ts)
 
 ```sh

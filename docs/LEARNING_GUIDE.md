@@ -81,7 +81,7 @@
 ## Chapter 04 — Project Structure
 
 ```text
-06-memory-ts/
+ai-06-agent-memory/
 ├── data/
 │   └── .gitkeep
 ├── docs/
