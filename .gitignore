@@ -1,0 +1,25 @@
+node_modules/
+dist/
+
+.env
+.env.local
+
+data/*
+!data/.gitkeep
+
+*.log
+
+.DS_Store
+
+# Local secrets, caches and runtime data
+.env.*
+!.env.example
+*.pem
+*.key
+*.tsbuildinfo
+coverage/
+.pnpm-store/
+*.sqlite*
+*.db
+*.db-*
+docker-data/

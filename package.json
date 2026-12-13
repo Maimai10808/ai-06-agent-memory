@@ -1,0 +1,45 @@
+{
+  "name": "memory-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Agent Memory 学习项目：截断、摘要与语义检索",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "test": "tsx --test src/tests/memory.test.ts",
+    "start": "tsx src/index.ts",
+    "stateless": "tsx src/examples/01-stateless.ts",
+    "history:memory": "tsx src/examples/02-in-memory.ts",
+    "history:file": "tsx src/examples/03-file-history.ts",
+    "truncation": "tsx src/examples/04-truncation.ts",
+    "summarization": "tsx src/examples/05-summarization.ts",
+    "seed": "tsx src/examples/06-seed-conversations.ts",
+    "retrieval": "tsx src/examples/07-retrieval.ts",
+    "hybrid": "tsx src/examples/08-hybrid-memory.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/openai": "^1.8.6",
+    "@zilliz/milvus2-sdk-node": "^3.0.11",
+    "dotenv": "^18.0.10",
+    "js-tiktoken": "^1.0.21",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
